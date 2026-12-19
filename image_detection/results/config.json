@@ -1,0 +1,15 @@
+{
+ "seed": 1024,
+ "epochs": 10,
+ "batch_size": 32,
+ "lr": 0.0002,
+ "betas": [
+  0.9,
+  0.999
+ ],
+ "eps": 1e-08,
+ "weight_decay": 0.0005,
+ "deepfakebench_commit": "f188b1c105465e2e5377eb536a95022ae0e4522d",
+ "best_val_auc": 0.9791270668174408,
+ "quick_test": false
+}

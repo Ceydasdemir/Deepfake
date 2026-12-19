@@ -1,0 +1,17 @@
+{
+ "device": "cuda:0",
+ "det_ms": 76.63876295000591,
+ "cls_ms": 15.40173280009185,
+ "total_ms_mean": 92.04049575009776,
+ "total_ms_max": 121.23861799955193,
+ "band": [
+  0.4,
+  0.6
+ ],
+ "frame_inconclusive": 158,
+ "frame_rate": 0.01763589686348923,
+ "frame_acc_rest": 0.9385297125326667,
+ "video_inconclusive": 14,
+ "video_rate": 0.02,
+ "video_acc_rest": 0.9650145772594753
+}
