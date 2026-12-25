@@ -1,0 +1,34 @@
+[server]
+showEmailPrompt = false
+# only this computer can open the page; change it to share the interface on a network
+address = "localhost"
+# above the 100 MB video limit on purpose, so that the app can explain why a file is rejected
+maxUploadSize = 300
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Colours and font of the project presentation
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F6F9FF"
+secondaryBackgroundColor = "#EEF4FF"
+textColor = "#0B1F44"
+borderColor = "#DBE7FB"
+font = "Inter, sans-serif"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-wght-normal.woff2"
+weight = "100 900"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-ext-wght-normal.woff2"
+weight = "100 900"
+unicodeRange = "U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF, U+20A0-20AB"
