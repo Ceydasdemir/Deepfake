@@ -1,0 +1,37 @@
+experiment,method,n,metric,value
+final,Grad-CAM,200,pass_rate,0.145
+final,Grad-CAM++,200,pass_rate,0.145
+final,LayerCAM,200,pass_rate,0.15
+final,HiResCAM,200,pass_rate,0.145
+block11,Grad-CAM,200,pass_rate,0.355
+block11,Grad-CAM++,200,pass_rate,0.335
+block11,LayerCAM,200,pass_rate,0.575
+block11,HiResCAM,200,pass_rate,0.65
+block2,Grad-CAM,200,pass_rate,0.225
+block12,Grad-CAM,200,pass_rate,0.17
+block11 Deepfakes,HiResCAM,50,pass_rate,0.74
+block11 Face2Face,HiResCAM,50,pass_rate,0.68
+block11 FaceSwap,HiResCAM,50,pass_rate,0.76
+block11 NeuralTextures,HiResCAM,50,pass_rate,0.42
+final Grad-CAM,Grey,200,pass_rate,0.145
+final Grad-CAM,Blur,200,pass_rate,0.01
+final Grad-CAM,ROAD imputation,200,pass_rate,0.015
+final Grad-CAM,ROAD logit margin,200,pass_rate,0.065
+real controls,Original,100,mean_p_fake,0.06393829
+real controls,Grey,100,mean_p_fake,0.46227226
+real controls,Blur,100,mean_p_fake,0.50432928
+real controls,ROAD imputation,100,mean_p_fake,0.33635501
+spatial Fake,Grad-CAM,200,center,1.80791397
+spatial Fake,Grad-CAM,200,edge,0.45130113
+spatial Fake,Grad-CAM,200,padding,0.16306265
+spatial Fake,Grad-CAM,200,mean_abs_delta,0.0829627
+spatial Real,Grad-CAM,100,center,0.37730253
+spatial Real,Grad-CAM,100,edge,1.50122827
+spatial Real,Grad-CAM,100,padding,1.77436507
+spatial Real,Grad-CAM,100,mean_abs_delta,0.0269365
+paired frames,Grad-CAM,1018,pixel_auc,0.72042777
+paired frames,LayerCAM,1018,pixel_auc,0.77425509
+paired frames,Centre,1018,pixel_auc,0.73566039
+SBI,HiResCAM top 20%,100,mean_iou,0.33816802
+SBI,Centre top 20%,100,mean_iou,0.49933756
+SBI,HiResCAM half peak,100,mean_iou,0.07186733
