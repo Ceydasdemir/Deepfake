@@ -1,0 +1,15 @@
+# Python 3.10+
+streamlit>=1.40
+altair>=5
+torch>=2.2
+torchvision>=0.17
+opencv-python-headless>=4.7
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+Pillow>=9.4
+tqdm>=4.64
+grad-cam>=1.4
+requests
+# install separately, without its old torch/numpy pins:
+#   pip install --no-deps facenet-pytorch==2.6.0
