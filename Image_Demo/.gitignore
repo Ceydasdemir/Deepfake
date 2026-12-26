@@ -1,0 +1,4 @@
+*.pth
+web_ui/examples/*/*.png
+__pycache__/
+*.pyc
