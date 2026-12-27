@@ -1,0 +1,9 @@
+models/
+.venv/
+__pycache__/
+# FF++ and other private media must not be published
+examples/real/*
+examples/fake/*
+!examples/real/astronaut.jpg
+!examples/fake/.gitkeep
+gallery/
